@@ -132,14 +132,18 @@ const Home = () => {
                 <Link to="/projects" className="btn btn-primary">
                   View Projects <FiArrowRight />
                 </Link>
-                <a
+                {/* <a
                   href="http://localhost:5000/api/resume/download"
                   className="btn btn-outline"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <FiDownload /> Resume
-                </a>
+                </a> */}
+
+                <Link to="/resume" className="btn btn-outline">
+                <FiDownload /> Resume
+                </Link>
               </motion.div>
 
               <motion.div
